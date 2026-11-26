@@ -1,0 +1,16 @@
+name: parkkeys_server
+description: Park Keys API written in pure Dart (replaces the Python/FastAPI backend).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  shelf_cors_headers: ^0.1.5
+  dart_jsonwebtoken: ^2.14.0
+  bcrypt: ^1.1.3
+  mailer: ^6.1.2
+  crypto: ^3.0.3

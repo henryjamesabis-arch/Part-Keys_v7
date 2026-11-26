@@ -1,0 +1,5 @@
+server/.env
+server/data/*.json
+server/.dart_tool/
+frontend/.dart_tool/
+frontend/build/

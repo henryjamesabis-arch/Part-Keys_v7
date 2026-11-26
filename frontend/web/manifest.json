@@ -1,0 +1,14 @@
+{
+  "name": "Park Keys",
+  "short_name": "Park Keys",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1b2527",
+  "theme_color": "#1b2527",
+  "description": "Live community tricycle queue with verified drivers and fair turns.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "logo.webp", "sizes": "239x239", "type": "image/webp" }
+  ]
+}
